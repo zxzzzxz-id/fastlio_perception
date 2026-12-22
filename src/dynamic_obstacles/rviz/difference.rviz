@@ -1,0 +1,89 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+    Tree Height: 440
+Visualization Manager:
+  Class: ""
+  Enabled: true
+  Global Options:
+    Fixed Frame: map
+    Background Color: 28; 31; 36
+    Frame Rate: 30
+  Displays:
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Static PCD
+      Enabled: true
+      Alpha: 0.52
+      Color Transformer: FlatColor
+      Color: 158; 164; 175
+      Style: Points
+      Size (Pixels): 2
+      Topic:
+        Value: /perception_debug/background
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+        Depth: 1
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Registered scan
+      Enabled: false
+      Color Transformer: FlatColor
+      Color: 76; 198; 255
+      Style: Points
+      Size (Pixels): 3
+      Topic:
+        Value: /cloud_registered
+        Reliability Policy: Best Effort
+        Depth: 1
+    - Class: rviz_default_plugins/PointCloud2
+      Name: LineFit ground
+      Enabled: true
+      Color Transformer: FlatColor
+      Color: 68; 237; 110
+      Style: Points
+      Size (Pixels): 4
+      Topic:
+        Value: /perception_debug/ground
+        Reliability Policy: Best Effort
+        Depth: 1
+    - Class: rviz_default_plugins/PointCloud2
+      Name: A - direct difference
+      Enabled: false
+      Color Transformer: FlatColor
+      Color: 255; 187; 35
+      Style: Spheres
+      Size (m): 0.07
+      Topic:
+        Value: /perception_debug/direct
+        Reliability Policy: Best Effort
+        Depth: 1
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Obstacle candidates
+      Enabled: true
+      Color Transformer: FlatColor
+      Color: 255; 32; 32
+      Style: Spheres
+      Size (m): 0.09
+      Topic:
+        Value: /perception_debug/obstacle_candidates
+        Reliability Policy: Best Effort
+        Depth: 1
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 16
+      Focal Point:
+        X: 5
+        Y: -3.3
+        Z: 0
+      Pitch: 1.05
+      Yaw: 4.712389
+      Target Frame: <Fixed Frame>
+Window Geometry:
+  Width: 1500
+  Height: 910
+  X: 10
+  Y: 20

@@ -1,0 +1,52 @@
+pcd_to_occupancy_map:
+  ros__parameters:
+    # flat：普通平地（默认）；competition：比赛场地，识别平台、坡道、楼梯和虚拟障碍。
+    terrain_mode: flat
+    # 栅格分辨率（米）
+    resolution: 0.03
+    # 相对每个栅格局部行驶表面的障碍高度范围。这样高平台、坡面和台阶踏面
+    # 不会因绝对 z 较高而被误判为障碍。
+    z_min: 0.15
+    z_max: 1.5
+    # 一个栅格里至少这么多点才算占据
+    min_points_per_cell: 2
+    # true: 没观测过的格子标 unknown(-1，灰色)，不当作可通行
+    # false: 边界框内一律当空闲(0，白色)
+    mark_unknown: true
+    # 栅格图所在坐标系
+    frame_id: "map"
+    # 发布话题
+    occupancy_topic: "/map"
+    # 非空时把结果存成 <prefix>.pgm 和 <prefix>.yaml
+    save_prefix: ""
+
+    # 从同一张先验 PCD 自动发布 /terrain/type 和 /terrain/direction。
+    auto_terrain: true
+    terrain_type_topic: "/terrain/type"
+    terrain_direction_topic: "/terrain/direction"
+    # 仅供 RViz 观察：地形彩色点云（坡道=绿色，台阶=橙色，静态实体和虚拟障碍=黑色）。
+    # /terrain/type 的 0..3 用 RViz 的 Map 显示无法分色，所以额外给这一路。
+    terrain_cloud_topic: "/terrain/colored"
+    # 两种模式搜索行驶表面的绝对 z 范围（米）。
+    surface_z_min: -0.30
+    surface_z_max: 1.20
+    # 以下参数仅用于比赛场地。
+    # 连续局部平面落在该坡度范围内时识别为坡道。
+    slope_min_deg: 5.0
+    slope_max_deg: 35.0
+    slope_fit_radius: 0.20
+    slope_max_residual: 0.020
+    # 规则指定的楼梯尺寸：每级进深 0.30m、高 0.15m、总宽 1.00m。
+    stair_rise: 0.15
+    stair_tread: 0.30
+    stair_rise_tolerance: 0.025
+    stair_half_width: 0.50
+    stair_min_width: 0.65
+    # 平台和坡面最小面积，楼梯单独校验踏步与两端平台。
+    terrain_min_component_area: 0.50
+    level_heights: [0.0, 0.60, 0.90]
+    level_tolerance: 0.08
+    cliff_height: 0.10
+    # 可选校正，每 9 个浮点数一组，端点为坡面或楼梯起止位置（不含接近段）。
+    # [低端x, 低端y, 高端x, 高端y, 宽度, 类型(2坡/3梯), 方向(0禁/1上/2下/3双向), 低层, 高层]
+    # passage_overrides: [2.3, -2.15, 3.2, -2.15, 1.0, 3.0, 2.0, 0.0, 1.0]

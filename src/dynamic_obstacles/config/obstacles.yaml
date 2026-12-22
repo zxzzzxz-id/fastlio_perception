@@ -1,0 +1,26 @@
+# 原始点云和地图差分共用，距离单位为米。安装外参和自车滤波由 FAST-LIO 的 mid360.yaml 提供。
+/**:
+  ros__parameters:
+    r_max: 11.0
+    obstacle_max_height: 1.5
+    grid_resolution: 0.05
+    chassis_size: [0.60, 0.60]  # 仅用于显示轮廓
+
+ground_segmentation:
+  ros__parameters:
+    obstacle_min_height: 0.15
+    max_dist_to_line: 0.10
+
+map_difference:
+  ros__parameters:
+    max_dist_to_line: 0.04
+    # 米。PCL 的平方距离在调用处换算。候选点不按簇大小过滤。
+    match_distance: 0.08
+    # 仅对照统计使用，单位为米和点数。
+    cluster_tolerance: 0.20
+    min_cluster_points: 3
+    # 等待同一采样时刻的 TF 及停更判定，单位秒。
+    timeout_s: 0.25
+    # 相邻扫描的位姿跳变门限，单位米和弧度。触发后需要重新定位。
+    jump_m: 0.50
+    jump_rad: 0.60

@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>dynamic_obstacles</name>
+  <version>0.1.0</version>
+  <description>LineFit ground segmentation, raw LiDAR obstacle detection and time-aligned map differencing for FAST-LIO.</description>
+  <maintainer email="duckwei259@gmail.com">duckq</maintainer>
+  <license>MIT</license>
+  <license>BSD</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>rclcpp</depend>
+  <depend>ament_index_cpp</depend>
+  <depend>eigen</depend>
+  <depend>yaml-cpp</depend>
+  <depend>livox_ros_driver2</depend>
+  <depend>tf2_ros</depend>
+  <depend>tf2</depend>
+  <depend>nav_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>libpcl-all-dev</depend>
+  <depend>pcl_conversions</depend>
+  <depend>visualization_msgs</depend>
+  <exec_depend>fast_lio</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+  <test_depend>python3-numpy</test_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

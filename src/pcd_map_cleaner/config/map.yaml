@@ -1,0 +1,8 @@
+# 所有加载地图的入口共用。true 每次启动前重新清图，false 直接加载原图。
+use_cleaned_map: false
+
+# 模型文件位于 src/fast_lio/PCD，只有先验点云时将 mesh 设为 ""。
+prior: model.pcd
+mesh: model.STL
+# pcd_map_cleaner/config 下的清图参数。
+cleaner_config: field.yaml
