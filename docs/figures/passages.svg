@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="182mm" height="29.6279mm" viewBox="0 0 1032 168" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, WenQuanYi Micro Hei, sans-serif" role="img" aria-labelledby="heading description">
+<title id="heading">L0 与 L1 分道上下，L1 与 L2 共用短楼梯</title><desc id="description">绿色单向坡道从 L0 通往 L1，橙色单向长楼梯从 L1 返回 L0，短楼梯连接 L1 与 L2，两个方向均开放。</desc>
+<defs>
+<marker id="tip" orient="auto" markerWidth="10" markerHeight="10" refX="9" refY="5" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#163248"/></marker>
+<marker id="accent" orient="auto" markerWidth="10" markerHeight="10" refX="9" refY="5" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#006e69"/></marker>
+</defs>
+<rect x="0" y="0" width="1032" height="168" rx="0" fill="white" stroke="none" stroke-width="1.5"/>
+<g id="level-0">
+<rect x="24" y="28" width="146" height="112" rx="7" fill="#e9edf0" stroke="none" stroke-width="1"/>
+<text x="97" y="79" font-size="20" font-weight="700" fill="#163248" text-anchor="middle">L0    地面</text>
+<text x="97" y="108" font-size="17" font-weight="500" fill="#425f72" text-anchor="middle">0.00 m</text>
+</g>
+<g id="level-1">
+<rect x="443" y="28" width="146" height="112" rx="7" fill="#bce3ff" stroke="none" stroke-width="1"/>
+<text x="516" y="79" font-size="20" font-weight="700" fill="#163248" text-anchor="middle">L1    一级台</text>
+<text x="516" y="108" font-size="17" font-weight="500" fill="#425f72" text-anchor="middle">0.60 m</text>
+</g>
+<g id="level-2">
+<rect x="862" y="28" width="146" height="112" rx="7" fill="#285d9a" stroke="none" stroke-width="1"/>
+<text x="935" y="79" font-size="20" font-weight="700" fill="white" text-anchor="middle">L2    二级台</text>
+<text x="935" y="108" font-size="17" font-weight="500" fill="white" text-anchor="middle">0.90 m</text>
+</g>
+<g id="ramp-up">
+<path d="M170 54H429" stroke="#008157" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M443 54L427 46V62Z" stroke="none" stroke-width="0" fill="#008157" stroke-linejoin="round" stroke-linecap="round" />
+<text x="306" y="39" font-size="18" font-weight="700" fill="#006946" text-anchor="middle">坡道 · 仅上行</text>
+</g>
+<g id="stairs-down">
+<path d="M443 113H184" stroke="#d26b06" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M170 113L186 105V121Z" stroke="none" stroke-width="0" fill="#d26b06" stroke-linejoin="round" stroke-linecap="round" />
+<text x="306" y="141" font-size="18" font-weight="700" fill="#9d4900" text-anchor="middle">长楼梯 · 仅下行</text>
+</g>
+<g id="stairs-both">
+<path d="M604 84H847" stroke="#d26b06" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M589 84L605 76V92Z M862 84L846 76V92Z" stroke="none" stroke-width="0" fill="#d26b06" stroke-linejoin="round" stroke-linecap="round" />
+<text x="725" y="66" font-size="18" font-weight="700" fill="#9d4900" text-anchor="middle">短楼梯 · 双向</text>
+<text x="725" y="113" font-size="15" font-weight="400" fill="#425f72" text-anchor="middle">上行与下行共用通道</text>
+</g>
+</svg>

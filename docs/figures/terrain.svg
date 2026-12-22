@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="182mm" height="53.9651mm" viewBox="0 0 1032 306" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, WenQuanYi Micro Hei, sans-serif" role="img" aria-labelledby="heading description">
+<title id="heading">三层场地的通道方向</title><desc id="description">坡道从 L0 到 L1，长楼梯从 L1 到 L0，短楼梯在 L1 与 L2 间双向连接。几何示意，非等比例。</desc>
+<defs>
+<marker id="tip" orient="auto" markerWidth="10" markerHeight="10" refX="9" refY="5" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#163248"/></marker>
+<marker id="accent" orient="auto" markerWidth="10" markerHeight="10" refX="9" refY="5" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#006e69"/></marker>
+</defs>
+<rect x="0" y="0" width="1032" height="306" rx="0" fill="white" stroke="none" stroke-width="1.5"/>
+<text x="23" y="32" font-size="20" font-weight="700" fill="#163248" text-anchor="start">比赛场地的通道关系</text>
+<text x="1008" y="31" font-size="15" font-weight="400" fill="#425f72" text-anchor="end">侧面示意 · 非等比例</text>
+<path d="M23 49H1009" stroke="#a6bdc8" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M348 70v210" stroke="#d9e4ea" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M684 70v210" stroke="#d9e4ea" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<g id="passage-0">
+<text x="180" y="85" font-size="19" font-weight="700" fill="#163248" text-anchor="middle">坡道上行</text>
+<rect x="30" y="216" width="84" height="28" rx="0" fill="#e3e7e9" stroke="none" stroke-width="1.5"/>
+<rect x="246" y="140" width="84" height="104" rx="0" fill="#9ad3f5" stroke="none" stroke-width="1.5"/>
+<path d="M30 216h84 M246 140h84" stroke="#163248" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M114 216L246 140V244H114Z" stroke="none" stroke-width="0" fill="#d6f2e4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M114 216L246 140" stroke="#128157" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M117 194L240 123" stroke="#163248" stroke-width="2.7" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<text x="72" y="203" font-size="17" font-weight="700" fill="#163248" text-anchor="middle">L0</text>
+<text x="288" y="127" font-size="17" font-weight="700" fill="#163248" text-anchor="middle">L1</text>
+<text x="72" y="237" font-size="15" font-weight="600" fill="#163248" text-anchor="middle">0 m</text>
+<text x="288" y="161" font-size="15" font-weight="600" fill="#163248" text-anchor="middle">0.60 m</text>
+<text x="180" y="278" font-size="17" font-weight="600" fill="#006e69" text-anchor="middle">L0 → L1    ·    高差 0.60 m</text>
+</g>
+<g id="passage-1">
+<text x="516" y="85" font-size="19" font-weight="700" fill="#163248" text-anchor="middle">长楼梯下行</text>
+<rect x="366" y="216" width="84" height="28" rx="0" fill="#e3e7e9" stroke="none" stroke-width="1.5"/>
+<rect x="582" y="140" width="84" height="104" rx="0" fill="#9ad3f5" stroke="none" stroke-width="1.5"/>
+<path d="M366 216h84 M582 140h84" stroke="#163248" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M450 216v-19h44v-19h44v-19h44v-19V244H450Z" stroke="none" stroke-width="0" fill="#fff0d9" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M450 216v-19h44v-19h44v-19h44v-19" stroke="#da7500" stroke-width="4.8" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M567 114L432 191" stroke="#163248" stroke-width="2.7" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<text x="408" y="203" font-size="17" font-weight="700" fill="#163248" text-anchor="middle">L0</text>
+<text x="624" y="127" font-size="17" font-weight="700" fill="#163248" text-anchor="middle">L1</text>
+<text x="408" y="237" font-size="15" font-weight="600" fill="#163248" text-anchor="middle">0 m</text>
+<text x="624" y="161" font-size="15" font-weight="600" fill="#163248" text-anchor="middle">0.60 m</text>
+<text x="516" y="278" font-size="17" font-weight="600" fill="#b55b08" text-anchor="middle">L1 → L0    ·    4 级</text>
+</g>
+<g id="passage-2">
+<text x="852" y="85" font-size="19" font-weight="700" fill="#163248" text-anchor="middle">短楼梯双向通行</text>
+<rect x="702" y="178" width="84" height="66" rx="0" fill="#9ad3f5" stroke="none" stroke-width="1.5"/>
+<rect x="918" y="140" width="84" height="104" rx="0" fill="#2b64ae" stroke="none" stroke-width="1.5"/>
+<path d="M702 178h84 M918 140h84" stroke="#163248" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M786 178v-19h132v-19V244H786Z" stroke="none" stroke-width="0" fill="#fff0d9" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M786 178v-19h132v-19" stroke="#da7500" stroke-width="4.8" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M803 142L896 116" stroke="#163248" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<path d="M899 128L806 154" stroke="#163248" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<text x="744" y="165" font-size="17" font-weight="700" fill="#163248" text-anchor="middle">L1</text>
+<text x="960" y="127" font-size="17" font-weight="700" fill="#163248" text-anchor="middle">L2</text>
+<text x="744" y="199" font-size="15" font-weight="600" fill="#163248" text-anchor="middle">0.60 m</text>
+<text x="960" y="161" font-size="15" font-weight="600" fill="white" text-anchor="middle">0.90 m</text>
+<text x="852" y="278" font-size="17" font-weight="600" fill="#b55b08" text-anchor="middle">L1 ↔ L2    ·    2 级</text>
+</g>
+</svg>

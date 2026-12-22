@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="182mm" height="75.4806mm" viewBox="0 0 1032 428" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, WenQuanYi Micro Hei, sans-serif" role="img" aria-labelledby="heading description">
+<title id="heading">FAST-LIO 建图与 BR 规划接口</title><desc id="description">先验地图、校正后的里程计和新增障碍点云分别进入 BR 控制器。</desc>
+<defs>
+<marker id="tip" orient="auto" markerWidth="10" markerHeight="10" refX="9" refY="5" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#163248"/></marker>
+<marker id="accent" orient="auto" markerWidth="10" markerHeight="10" refX="9" refY="5" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#006e69"/></marker>
+</defs>
+<rect x="0" y="0" width="1032" height="428" rx="0" fill="white" stroke="none" stroke-width="1.5"/>
+<g id="mapping">
+<rect x="0" y="0" width="1032" height="103" rx="0" fill="#edf5f7" stroke="none" stroke-width="1.5"/>
+<text x="25" y="32" font-size="19" font-weight="700" fill="#006e69" text-anchor="start">赛前建图</text>
+<text x="25" y="65" font-size="15" font-weight="400" fill="#425f72" text-anchor="start">保存先验</text>
+<path d="M130 20V83" stroke="#b0c9d1" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<g id="mid360">
+<rect x="161" y="40" width="46" height="29" rx="5" fill="white" stroke="#163248" stroke-width="2"/>
+<rect x="162" y="45" width="44" height="12" rx="0" fill="#163248" stroke="none" stroke-width="1.5"/>
+<circle cx="185" cy="51" r="4" fill="#4ccec0" stroke="none" stroke-width="1.5"/>
+<path d="M157 71H211 M164 34 Q184 15 204 34 M173 34 Q184 24 195 34" stroke="#006e69" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text x="232" y="47" font-size="19" font-weight="700" fill="#163248" text-anchor="start">MID-360</text>
+<text x="232" y="72" font-size="15" font-weight="400" fill="#425f72" text-anchor="start">点云 + IMU</text>
+</g>
+<path d="M351 51H410" stroke="#163248" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<g id="lio-map">
+<path d="M441 71L456 39L478 55L497 26" stroke="#006e69" stroke-width="2.5" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="441" cy="71" r="4" fill="white" stroke="#006e69" stroke-width="2.3"/>
+<circle cx="456" cy="39" r="4" fill="white" stroke="#006e69" stroke-width="2.3"/>
+<circle cx="478" cy="55" r="4" fill="white" stroke="#006e69" stroke-width="2.3"/>
+<circle cx="497" cy="26" r="4" fill="white" stroke="#006e69" stroke-width="2.3"/>
+<text x="521" y="47" font-size="19" font-weight="700" fill="#163248" text-anchor="start">FAST-LIO 建图</text>
+<text x="521" y="72" font-size="15" font-weight="400" fill="#425f72" text-anchor="start">估计位姿，累积扫描</text>
+</g>
+<path d="M699 51H755" stroke="#163248" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<g id="prior">
+<circle cx="786" cy="46" r="2.7" fill="#006e69" stroke="none" stroke-width="1.5"/>
+<circle cx="795" cy="42" r="2.7" fill="#006e69" stroke="none" stroke-width="1.5"/>
+<circle cx="804" cy="38" r="2.7" fill="#006e69" stroke="none" stroke-width="1.5"/>
+<circle cx="813" cy="34" r="2.7" fill="#006e69" stroke="none" stroke-width="1.5"/>
+<circle cx="822" cy="30" r="2.7" fill="#006e69" stroke="none" stroke-width="1.5"/>
+<circle cx="790" cy="55" r="2.7" fill="#006e69" stroke="none" stroke-width="1.5"/>
+<circle cx="799" cy="51" r="2.7" fill="#006e69" stroke="none" stroke-width="1.5"/>
+<circle cx="808" cy="47" r="2.7" fill="#006e69" stroke="none" stroke-width="1.5"/>
+<circle cx="817" cy="43" r="2.7" fill="#006e69" stroke="none" stroke-width="1.5"/>
+<circle cx="826" cy="39" r="2.7" fill="#006e69" stroke="none" stroke-width="1.5"/>
+<circle cx="794" cy="64" r="2.7" fill="#006e69" stroke="none" stroke-width="1.5"/>
+<circle cx="803" cy="60" r="2.7" fill="#006e69" stroke="none" stroke-width="1.5"/>
+<circle cx="812" cy="56" r="2.7" fill="#006e69" stroke="none" stroke-width="1.5"/>
+<circle cx="821" cy="52" r="2.7" fill="#006e69" stroke="none" stroke-width="1.5"/>
+<circle cx="830" cy="48" r="2.7" fill="#006e69" stroke="none" stroke-width="1.5"/>
+<circle cx="798" cy="73" r="2.7" fill="#006e69" stroke="none" stroke-width="1.5"/>
+<circle cx="807" cy="69" r="2.7" fill="#006e69" stroke="none" stroke-width="1.5"/>
+<circle cx="816" cy="65" r="2.7" fill="#006e69" stroke="none" stroke-width="1.5"/>
+<circle cx="825" cy="61" r="2.7" fill="#006e69" stroke="none" stroke-width="1.5"/>
+<circle cx="834" cy="57" r="2.7" fill="#006e69" stroke="none" stroke-width="1.5"/>
+<text x="859" y="47" font-size="19" font-weight="700" fill="#163248" text-anchor="start">先验 PCD</text>
+<text x="859" y="72" font-size="15" font-weight="400" fill="#425f72" text-anchor="start">实扫图或清理图</text>
+</g>
+</g>
+<text x="25" y="140" font-size="19" font-weight="700" fill="#006e69" text-anchor="start">场上感知</text>
+<text x="326" y="140" font-size="16" font-weight="600" fill="#425f72" text-anchor="middle">处理过程</text>
+<text x="647" y="140" font-size="16" font-weight="600" fill="#425f72" text-anchor="middle">交给控制器的数据</text>
+<text x="918" y="140" font-size="16" font-weight="600" fill="#425f72" text-anchor="middle">外部主控</text>
+<g id="lane-0">
+<circle cx="32" cy="192" r="12" fill="#006e69" stroke="none" stroke-width="1.5"/>
+<text x="32" y="197" font-size="15" font-weight="700" fill="white" text-anchor="middle">1</text>
+<text x="55" y="197" font-size="15" font-weight="500" fill="#163248" text-anchor="start">先验 PCD</text>
+<path d="M193 192H218" stroke="#163248" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<g id="process-0">
+<rect x="220" y="159" width="236" height="66" rx="6" fill="#f2f6f8" stroke="#a6bdc8" stroke-width="1.3"/>
+<text x="338" y="189" font-size="18" font-weight="700" fill="#163248" text-anchor="middle">行驶面与地形识别</text>
+<text x="338" y="212" font-size="15" font-weight="400" fill="#425f72" text-anchor="middle">平台、通道与落差封边</text>
+</g>
+<path d="M456 192H507" stroke="#006e69" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#accent)"/>
+<g id="output-0">
+<rect x="509" y="159" width="276" height="66" rx="6" fill="#e1f3ef" stroke="#69aaa4" stroke-width="1.3"/>
+<text x="647" y="189" font-size="18" font-weight="700" fill="#006e69" text-anchor="middle">静态占据栅格</text>
+<text x="647" y="212" font-size="15" font-weight="400" fill="#425f72" text-anchor="middle">/map</text>
+</g>
+<path d="M785 192H831" stroke="#163248" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+</g>
+<g id="lane-1">
+<circle cx="32" cy="282" r="12" fill="#006e69" stroke="none" stroke-width="1.5"/>
+<text x="32" y="287" font-size="15" font-weight="700" fill="white" text-anchor="middle">2</text>
+<text x="55" y="287" font-size="15" font-weight="500" fill="#163248" text-anchor="start">实时扫描 + 先验</text>
+<path d="M193 282H218" stroke="#163248" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<g id="process-1">
+<rect x="220" y="249" width="236" height="66" rx="6" fill="#f2f6f8" stroke="#a6bdc8" stroke-width="1.3"/>
+<text x="338" y="279" font-size="18" font-weight="700" fill="#163248" text-anchor="middle">FAST-LIO 重定位</text>
+<text x="338" y="302" font-size="15" font-weight="400" fill="#425f72" text-anchor="middle">ICP 粗配准 + GICP 精配准</text>
+</g>
+<path d="M456 282H507" stroke="#006e69" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#accent)"/>
+<g id="output-1">
+<rect x="509" y="249" width="276" height="66" rx="6" fill="#e1f3ef" stroke="#69aaa4" stroke-width="1.3"/>
+<text x="647" y="279" font-size="18" font-weight="700" fill="#006e69" text-anchor="middle">校正后的里程计</text>
+<text x="647" y="302" font-size="15" font-weight="400" fill="#425f72" text-anchor="middle">/OdometryHighFreq</text>
+</g>
+<path d="M785 282H831" stroke="#163248" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+</g>
+<g id="lane-2">
+<circle cx="32" cy="372" r="12" fill="#006e69" stroke="none" stroke-width="1.5"/>
+<text x="32" y="377" font-size="15" font-weight="700" fill="white" text-anchor="middle">3</text>
+<text x="55" y="377" font-size="15" font-weight="500" fill="#163248" text-anchor="start">去畸变点云 + 先验</text>
+<path d="M193 372H218" stroke="#163248" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<g id="process-2">
+<rect x="220" y="339" width="236" height="66" rx="6" fill="#f2f6f8" stroke="#a6bdc8" stroke-width="1.3"/>
+<text x="338" y="369" font-size="18" font-weight="700" fill="#163248" text-anchor="middle">LineFit 与地图差分</text>
+<text x="338" y="392" font-size="15" font-weight="400" fill="#425f72" text-anchor="middle">去地面，保留新增回波</text>
+</g>
+<path d="M456 372H507" stroke="#006e69" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#accent)"/>
+<g id="output-2">
+<rect x="509" y="339" width="276" height="66" rx="6" fill="#e1f3ef" stroke="#69aaa4" stroke-width="1.3"/>
+<text x="647" y="369" font-size="18" font-weight="700" fill="#006e69" text-anchor="middle">规划障碍点云</text>
+<text x="647" y="392" font-size="15" font-weight="400" fill="#425f72" text-anchor="middle">/perception/obstacles</text>
+</g>
+<path d="M785 372H831" stroke="#163248" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+</g>
+<g id="br-controller">
+<rect x="833" y="159" width="175" height="246" rx="6" fill="white" stroke="#a6bdc8" stroke-width="1.6"/>
+<text x="920" y="213" font-size="20" font-weight="700" fill="#163248" text-anchor="middle">BR 控制器</text>
+<text x="920" y="243" font-size="16" font-weight="400" fill="#425f72" text-anchor="middle">平面路径规划</text>
+<path d="M920 260V296" stroke="#163248" stroke-width="2.3" fill="none" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tip)"/>
+<path d="M875 337C906 337 896 312 918 312S935 332 965 308" stroke="#bd218c" stroke-width="3.5" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="875" cy="337" r="4" fill="white" stroke="#bd218c" stroke-width="2"/>
+<circle cx="965" cy="308" r="4" fill="#bd218c" stroke="none" stroke-width="1.5"/>
+<text x="920" y="373" font-size="18" font-weight="700" fill="#163248" text-anchor="middle">/plan</text>
+</g>
+</svg>
